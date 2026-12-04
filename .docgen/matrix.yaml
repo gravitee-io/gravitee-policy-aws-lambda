@@ -1,6 +1,10 @@
 rows:
     - data:
-          plugin: "3.x"
+          plugin: "3.5.1 and above"
+          apim: "4.9.x and above"
+          java: "21"
+    - data:
+          plugin: "3.0.0 to 3.5.0"
           apim: "4.8.x and above"
           java: "21"
     - data:
