@@ -53,7 +53,8 @@ Strikethrough text indicates that a version is deprecated.
 
 | Plugin version| APIM| Java version |
 | --- | --- | ---  |
-|3.x|4.8.x and above|21 |
+|3.5.1 and above|4.9.x and above|21 |
+|3.0.0 to 3.5.0|4.8.x and above|21 |
 |2.x|4.7.x|21 |
 |1.x|3.x to 4.6.x|17 |
 
